@@ -26,7 +26,7 @@ function rs() { const d = devicePixelRatio || 1; W = innerWidth; H = innerHeight
 addEventListener('resize', rs); rs();
 
 const WORLD = 3200, BLOCK = 400, ROAD = 120;
-const BOT_LINK = ''; // вставьте ссылку вида 'https://t.me/ИМЯ_БОТА?startapp'
+const BOT_LINK = 'https://t.me/GameZombie_bot?startapp'; // вставьте ссылку вида 'https://t.me/ИМЯ_БОТА?startapp'
 const park = (i, j) => (i * 5 + j * 3) % 7 === 0;
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 let P, Z, B, PT, score, wave, kills, over, overAt, spawnT, fireT, shots, shake = 0, best = 0, keys = {}, joy = null, C = [], U = [], K = [], drive = null, tapT = 0, pick = null, lw = 1;
