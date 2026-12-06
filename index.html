@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<title>Dead City</title>
+<title>Dead Block</title>
 <style>
 html,body{margin:0;height:100%;background:#0e0b10;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;font-family:system-ui,sans-serif}
 canvas{display:block;width:100%;height:100%}
@@ -88,7 +88,7 @@ function boom(x, y) {
   if (Math.hypot(P.x - x, P.y - y) < 110) { if (drive) drive.hp -= 25; else P.hp -= 20 * P.arm; }
 }
 function share() {
-  const u = 'https://t.me/share/url?url=' + encodeURIComponent(BOT_LINK || location.origin + location.pathname) + '&text=' + encodeURIComponent('Я убил ' + kills + ' зомби и пережил ' + (wave - 1) + ' волн в Dead City. Сможешь больше?');
+  const u = 'https://t.me/share/url?url=' + encodeURIComponent(BOT_LINK || location.origin + location.pathname) + '&text=' + encodeURIComponent('Я убил ' + kills + ' зомби и пережил ' + (wave - 1) + ' волн в Dead Block. Сможешь больше?');
   try { tg.openTelegramLink(u); } catch (e) { window.open(u, '_blank'); }
 }
 function mk(a, d, boss) {
